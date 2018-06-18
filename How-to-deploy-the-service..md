@@ -18,6 +18,7 @@ Create a file named `config.staging.json` with following text.
 "redirectUrl": "fill later",
 "googleServiceAccount": "fill later",
 "homeGraphServiceAccount": "fill later",
+"isLocal": true,
 "mongodb": "fill later",
 "smartHomeProviderApiKey": "not used currently"
 }
@@ -48,6 +49,16 @@ The MozAssist use Firestore as database to store oauth state, oauth token, and G
 ```
 "googleServiceAccount": <JSON format text downloaded above>,
 ```
+
+## Setup Mongodb. (optional)
+The MozAssist use Mongodb and [agenda](https://github.com/agenda/agenda) to polling the devices properties and report the state.
+Setup the [Mongodb](https://cloud.mongodb.com/) and get the database uri.
+```
+"mongodb": {
+  "uri": "mongodb://....
+}
+```
+If not setup Mongod, the MozAssist response a device state with [Query request](https://developers.google.com/actions/smarthome/#report-state). 
 
 ## Start MozAssist.
 1. Execute following commands on project root folder.
