@@ -25,6 +25,36 @@ MozAssit uses SmarthomeAction.
 * Cons
     * Restrict [Device Types](https://developers.google.com/actions/smarthome/guides/) and [Operations](https://developers.google.com/actions/smarthome/traits/). However, currently they have wider supporting than the Gateway other than sensor device type.
     * Need a server centralizing the Gateway.
+    * When publish service, need to send devices for Google QA test.
+```
+Hello Smart Home Developer, 
+
+Thank you for submitting your app for review, and congratulations on getting this far in the process. Your app "MozAssist" (with project ID "mozassist-8fb15 (ID: 73881426618)") has passed the first review and the next step is to get your smart home device ‘Works with Assistant’ certified. 
+
+Please fill out this intake form that Allion USA requires to begin validating your Smart Home integration. The set of QA test cases that will be run are described here. 
+
+We work with a third-party certification vendor called Allion USA for device testing and certification. Please complete the form, and follow their instructions to continue on your journey. 
+
+Action Required - Submit the following:
+
+    Send two sets of devices to the address in the intake form.
+    Include two of each device type you’re supporting. Those devices will not be returned.
+    Include setup instructions. If your app only works on certain versions of Android/iOS, include this information.
+    If you are a hub or an integration provider, include your most popular devices that will be covered by the Smart Home app being validated.
+    You should not have any special accounts that require whitelisting or other work done that is outside of what a typical consumer would experience.
+    If you device requires a subscription to be operated and tested the subscription services should be provided to Allion USA for free.
+    All servers must be in production prior to shipping devices to Allion USA. The app being verified will be considered as your production app.
+    Do not submit a QA or Dev environment app to be tested.
+    Make sure the icon is round @ 144x144 with a transparent background in png format.
+    Ensure that the verbiage at the time of account linking says, “Google is requiring access …. ” and not “Google Assistant” or anything else.
+
+Important Notes
+
+    Allion USA’s email for this testing: allion-google-testing@googlegroups.com
+    Google will cover only the first two rounds of certification testing. If your integration requires additional rounds of testing, you will be responsible for the cost of that work with Allion USA.
+
+If you have questions here, please coordinate with Allion USA directly.
+```
 
 ## Google Assistant SDK
 Google Assistant SDK is embeded to Google assistant clients(e.g. smartphone, speaker ...) as client and enable to use Google assistant service.
