@@ -88,13 +88,13 @@ Click `Name your Smart Home action`. Set a name what you want. Click `save`.
 3. Fill Client information as forllowing and click next.
     * Client ID issued by your Actions to Google: clientId value on `config.staging.json`.
     * Client secret: clientSecret value on `config.staging.json`.
-    * Authorization URL: https://<your-service-address>/oauth
-    * Token URL: https://<your-service-address>/token
+    * Authorization URL: `https://<your-service-address>/oauth`
+    * Token URL: `https://<your-service-address>/token`
 4. Fill Scopes as `readwrite` and click Next.
 5. Fill least one word to Testing instructions and click Save.
 
 ### Build Actions
-Click Add Action(s) > Add your first action. Fill Add fulfillment URL as https://<your-service-address>/smarthome and click DONE.
+Click Add Action(s) > Add your first action. Fill Add fulfillment URL as `https://<your-service-address>/smarthome` and click DONE.
 
 ### Start Test.
 Click TEST.
